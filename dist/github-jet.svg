@@ -239,7 +239,7 @@
 <rect x="1043" y="126" width="21" height="16" rx="3" fill="#143322"></rect>
 <rect x="1043" y="149" width="21" height="16" rx="3" fill="#176B3B"><title>2 contributions</title></rect>
 <rect x="1043" y="172" width="21" height="16" rx="3" fill="#143322"></rect>
-<rect x="1043" y="195" width="21" height="16" rx="3" fill="#143322"></rect>
+<rect x="1043" y="195" width="21" height="16" rx="3" fill="#238D4D"><title>6 contributions</title></rect>
 <path d="M53 231 H1068" stroke="#22583B" stroke-dasharray="7 8"/>
 <g><path d="M0 -21 L8 -3 L20 3 L20 11 L5 7 L0 18 L-5 7 L-20 11 L-20 3 L-8 -3 Z" stroke="#B0FFCC" stroke-width="2" fill="#38D878"/>
 <path d="M-4 14 L0 25 L4 14" fill="#FFB95F"><animate attributeName="opacity" values=".35;1;.35" dur=".2s" repeatCount="indefinite"/></path>
