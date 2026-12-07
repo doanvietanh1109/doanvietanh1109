@@ -38,7 +38,7 @@
           fill="none" stroke="#6EE7A1" stroke-width="3"/>
         <text x="136" y="419" font-size="29"
           class="label">contributions</text>
-<text x="85" y="547" class="big" font-size="82">121</text>
+<text x="85" y="547" class="big" font-size="82">124</text>
 <text x="85" y="592" class="label" font-size="23">last 12 months</text>
 <path d="M535 601 H1010" stroke="#34513F" stroke-width="2"/>
 <rect x="548" y="514" width="25" height="85" rx="5" fill="#3B8560"/>
@@ -58,7 +58,7 @@
 <text x="911" y="636" text-anchor="middle" font-size="17" class="label">Oct</text>
 <rect x="938" y="456" width="25" height="143" rx="5" fill="#3B8560"/>
 <text x="950" y="636" text-anchor="middle" font-size="17" class="label">Nov</text>
-<rect x="977" y="541" width="25" height="58" rx="5" fill="#86EFAC"/>
+<rect x="977" y="534" width="25" height="65" rx="5" fill="#86EFAC"/>
 <text x="989" y="636" text-anchor="middle" font-size="17" class="label">Dec</text>
-<text x="83" y="695" font-size="17" class="label">Source: GitHub API - @doanvietanh1109 - refreshed 2026-12-06 UTC</text>
+<text x="83" y="695" font-size="17" class="label">Source: GitHub API - @doanvietanh1109 - refreshed 2026-12-07 UTC</text>
 </svg>
